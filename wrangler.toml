@@ -1,0 +1,17 @@
+# 🔮 赛博占卜 - Cyber Fortune
+# Cloudflare Workers 配置文件
+# 
+# 部署命令: npx wrangler deploy
+# 本地开发: npx wrangler dev
+
+name = "cyber-fortune"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+# 账户配置 (可选，如果已登录则自动使用)
+# account_id = "your_account_id"
+
+# 路由配置 (可选，用于自定义域名)
+# routes = [
+#   { pattern = "fortune.yourdomain.com/*", zone_name = "yourdomain.com" }
+# ]
